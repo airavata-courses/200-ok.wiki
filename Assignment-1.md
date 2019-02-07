@@ -39,7 +39,7 @@ git checkout release-1.0.0
 
 Step 1: Set up Search and filter
 
-Change directory to `add-parking-api/` and do the following
+Change directory to `add_parking_api/` and do the following
 
 ```
 cd add-parking-api
@@ -50,7 +50,7 @@ npm start
 Step 2: Open another terminal to start spring service:
 
 ```
-cd ../java-api/park-my-car
+cd ../java_api/park-my-car
 mvn clean install
 mvn spring-boot:run
 ```
