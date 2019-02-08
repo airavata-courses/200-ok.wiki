@@ -7,10 +7,12 @@
 
 ### Node v8.15.0 : https://www.npmjs.com/get-npm
 
-### Maven : http://maven.apache.org
-* [Download Guide](http://maven.apache.org/download.cgi)
-* [Installation Guide](http://maven.apache.org/install.html)
-* Check version: ```$ mvn -v```
+### [Maven](http://maven.apache.org) ( [Download](http://maven.apache.org/download.cgi) | [Install](http://maven.apache.org/install.html) )
+
+Check version: 
+```
+$ mvn -v
+```
 
 ### Pip3 : https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/
 
