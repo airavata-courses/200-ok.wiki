@@ -9,10 +9,9 @@
 
 ### [Maven](http://maven.apache.org) ( [Download](http://maven.apache.org/download.cgi) | [Install](http://maven.apache.org/install.html) )
 
-* Check version: 
-```
-$ mvn -v
-```
+* To check if you already have maven installed, check for the version by typing the following command in your terminal: ``$ mvn -v``
+* If this message: `` -bash: mvn: command not found  `` is displayed, you need to install maven.
+* Use homebrew to install maven with the following command `` brew install maven ``
 
 ### Pip3 : https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/
 
