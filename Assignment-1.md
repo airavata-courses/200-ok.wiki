@@ -9,7 +9,7 @@
 
 ### [Maven](http://maven.apache.org) ( [Download](http://maven.apache.org/download.cgi) | [Install](http://maven.apache.org/install.html) )
 
-Check version: 
+* Check version: 
 ```
 $ mvn -v
 ```
