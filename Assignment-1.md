@@ -39,7 +39,7 @@ git checkout release-1.0.0
 
 ### Start Services:
 
-(We hope at this point all the pre-requisite is already installed on your **Linux** machine)
+(We hope at this point all the pre-requisites have been already installed on your **Linux** machine)
 
 Step 1: Set up Search and filter
 
