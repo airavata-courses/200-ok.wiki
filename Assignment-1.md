@@ -1,15 +1,18 @@
 # 200-ok
 
 ## Pre-requisite :
-Python 3.5 : https://www.python.org/downloads/release/python-352/
+### Python 3.5 : https://www.python.org/downloads/release/python-352/
 
-Java SE JDK 1.8 : https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+### Java SE JDK 1.8 : https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-Node v8.15.0 : https://www.npmjs.com/get-npm
+### Node v8.15.0 : https://www.npmjs.com/get-npm
 
-Maven : https://www-eu.apache.org/dist/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip
+### Maven : http://maven.apache.org
+* [Download Guide](http://maven.apache.org/download.cgi)
+* [Installation Guide](http://maven.apache.org/install.html)
+* Check version: ```$ mvn -v```
 
-Pip3 : https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/
+### Pip3 : https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/
 
 We suggest to use Linux based operating system(MacOs or Ubuntu)
 
