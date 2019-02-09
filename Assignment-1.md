@@ -1,13 +1,13 @@
 # 200-ok
 
 ## Pre-requisite :
-### Python 3.5 : https://www.python.org/downloads/release/python-352/
+### Python 3.5 : [Download](https://www.python.org/downloads/release/python-352/) | [Install](https://realpython.com/installing-python/)
 
-### Java SE JDK 1.8 : https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+### Java SE JDK 1.8 : [Download](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) | [Install](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html)
 
-### Node v8.15.0 : https://www.npmjs.com/get-npm
+### Node v8.15.0 : [Download](https://www.npmjs.com/get-npm) | [Install](https://www.taniarascia.com/how-to-install-and-use-node-js-and-npm-mac-and-windows/)
 
-### [Maven](http://maven.apache.org) ( [Download](http://maven.apache.org/download.cgi) | [Install](http://maven.apache.org/install.html) )
+### Maven : [Download](http://maven.apache.org/download.cgi) | [Install](http://maven.apache.org/install.html) 
 
 * To check if you already have maven installed, check for the version by typing the following command in your terminal: ``$ mvn -v``
 * If this message: `` -bash: mvn: command not found  `` is displayed, you need to install maven.
