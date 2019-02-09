@@ -1,6 +1,6 @@
 # 200-ok
 
-## Pre-requisite :
+## Pre-requisites :
 ### Python 3.5 : [Download](https://www.python.org/downloads/release/python-352/) | [Install](https://realpython.com/installing-python/)
 
 ### Java SE JDK 1.8 : [Download](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) | [Install](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html)
