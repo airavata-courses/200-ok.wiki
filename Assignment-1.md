@@ -75,6 +75,10 @@ cd ../java_api/park-my-car
 mvn clean install
 mvn spring-boot:run
 ```
+If you get runtime error related to plugin repositories, try cleaning maven cache.
+```
+mvn -U clean spring-boot:run
+```
 
 Step 3 : Open yet another terminal to start python service:
 
