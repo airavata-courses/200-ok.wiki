@@ -111,13 +111,13 @@ mkvirtualenv flaskapi-env
 Start python virtual environment :- For Linux and MAC:
 
 `
-source searchfilter-env/bin/activate
+source flaskapi-env/bin/activate
 `
 
 Next, install requirements:
 
 `
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 `
 
 run Python file:
