@@ -126,4 +126,4 @@ run Python file:
 python3 app.py
 `
 
-Step 4 : Now that all the services are running go to html_frontend and open Home.html in the browser
+Step 4 : Now that all the services are running go to html_frontend and open index.html in the browser
