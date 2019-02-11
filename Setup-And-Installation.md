@@ -81,6 +81,7 @@ Additional installation for Windows:
 `
 pip install virtualenvwrapper-win
 `
+> Refer this [article](https://mothergeo-py.readthedocs.io/en/latest/development/how-to/venv-win.html) for tips on how to setup virtual env on windows.
 
 Create searchfilter-env Environment for linux and mac : 
 
