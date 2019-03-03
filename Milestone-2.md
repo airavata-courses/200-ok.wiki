@@ -30,5 +30,7 @@ Consul is a distributed service mesh to connect different services dynamically. 
 * Java service running as `java.service.consul`.
 * Python service running as `python.service.consul`.
 
+Each service instance is registered with a `consul client` which in turn connects to a central server making a complete network. Each service can connect to other service directly by using the consul service lookup rather than using the actual IP. This is useful incase a service dies, the control can be dynamically passed to another instance of the same service.
+
 You can check our service registry UI by visiting our consul services [page](http://149.165.156.109:8500/ui/dc1/services).
 ***
