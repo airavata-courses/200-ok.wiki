@@ -23,5 +23,12 @@
 
 ## Website
 * Hosted the website on http://149.165.171.36 . Please do all the required testing from the UI
+
 ## Hashicorp Consul:
-* You can check our service registry UI by entering the URL: http://149.165.156.109:8500/ui
+Consul is a distributed service mesh to connect different services dynamically. In our system, we have 3 primary services running on a distributed network. Each service has at least 2 instance running so as to balance the load. Following are our services:
+* Nodejs service running as `nodejs.service.consul`.
+* Java service running as `java.service.consul`.
+* Python service running as `python.service.consul`.
+
+* You can check our service registry UI by visiting our consul services [page](http://149.165.156.109:8500/ui/dc1/services).
+***
