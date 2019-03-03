@@ -21,5 +21,7 @@
 * make a dummy commit to this branch. OR you can add your name to the testing file to mention that you are making a dummy commit and push it.
 * http://149.165.171.36:8080 for Build deployment process.
 
+## Website
+* Hosted the website on http://149.165.171.36 . Please do all the required testing from the UI
 ## Hashicorp Consul:
 * You can check our service registry UI by entering the URL: http://149.165.157.125:8500
