@@ -4,7 +4,6 @@
 
 
 
-
 ## Things achieved in this milestone:
 * CI/CD through Jenkins
 * Implemented Hashicorp Consul for service registry
