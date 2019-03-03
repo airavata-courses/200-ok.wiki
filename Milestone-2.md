@@ -24,4 +24,4 @@
 ## Website
 * Hosted the website on http://149.165.171.36 . Please do all the required testing from the UI
 ## Hashicorp Consul:
-* You can check our service registry UI by entering the URL: http://149.165.157.125:8500
+* You can check our service registry UI by entering the URL: http://149.165.156.109:8500/ui
