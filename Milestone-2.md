@@ -1,7 +1,7 @@
 # Milestone 2
 ***
 ## Updated Architecture Diagram
-
+![Distributed Architecture Diagram](https://github.com/airavata-courses/200-ok/blob/develop/Distributed%20Architecture%20Diagram.jpeg)
 
 
 ## Things achieved in this milestone:
