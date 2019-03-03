@@ -11,9 +11,7 @@
 
 ## Jenkins CI/CD steps:
 ### Step -1:
-* Request any of the team members to create Jenkins user id and password. forward your full name and email id as your details. These details are required for monitoring the job build sequence for Continuous Deployment.
-* http://149.165.171.36:8080 : Jenkins URL. Log in with the user Id and password provided to you.
-These are the jobs for building and deploying our project. 
+* http://149.165.171.36:8080 : Jenkins URL. Click this and you will go to the Jenkins page where you will be able to see all our builds. We are not giving access as you will see if the build is been created without logging in.
 * There are three builds. build-add-parking, build-flask-api, and build-parking-garage.
 
 ### Step -2:
