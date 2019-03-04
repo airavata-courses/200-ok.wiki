@@ -28,14 +28,17 @@ Find it here on the [Home Page](https://github.com/airavata-courses/200-ok/wiki)
 * Hosted the website on http://149.165.171.36 . Please do all the required testing from the UI
 
 ## Hashicorp Consul
-Consul is a distributed service mesh to connect different services dynamically. In our system, we have 3 primary services running on a distributed network. Each service has at least 2 instance running so as to balance the load. Following are our services:
+Consul is a distributed service mesh to connect different services dynamically. In our system, we have 3 primary services running on a distributed network. Each service has at least 2 instances running so as to balance the load. Following are our services:
 * Nodejs service running as `nodejs.service.consul`.
 * Java service running as `java.service.consul`.
 * Python service running as `python.service.consul`.
 
-Each service instance is registered with a `consul client` which in turn connects to a central server making a complete network. Each service can connect to other service directly by using the consul service lookup rather than using the actual IP. This is useful incase a service dies, the control can be dynamically passed to another instance of the same service.
+Each service instance is registered with a `consul client` which in turn connects to a central server making a complete network. Each service can connect to other services directly by using the consul service lookup rather than using the actual IP. This is useful in case a service dies, the control can be dynamically passed to another instance of the same service.
 
 You can check our service registry UI by visiting our consul services [page](http://149.165.156.109:8500/ui/dc1/services).
 
 ## Challenges Faced
+* The ssh connection did not work for all the nodes while connecting multiple nodes for pipeline
+* Consul connections are slow. Takes time to hit the service.
+
 ***
