@@ -14,7 +14,7 @@ Find it here on the [Home Page](https://github.com/airavata-courses/200-ok/wiki)
 
 ## Jenkins CI/CD steps
 ### Step -1:
-* http://149.165.171.36:8080 : Jenkins URL. Click this and you will go to the Jenkins page where you will be able to see all our builds. We are not giving access as you will see if the build is been created without logging in.
+* http://149.165.169.93:8080/ : Jenkins URL. Click this and you will go to the Jenkins page where you will be able to see all our builds. We are not giving access as you will see if the build is been created without logging in.
 * There are three builds. build-add-parking, build-flask-api, and build-parking-garage.
 
 ### Step -2:
@@ -22,10 +22,10 @@ Find it here on the [Home Page](https://github.com/airavata-courses/200-ok/wiki)
 * Change the branch to develop using the following command
 * git checkout develop
 * make a dummy commit to this branch. OR you can add your name to the testing file to mention that you are making a dummy commit and push it.
-* http://149.165.171.36:8080 for Build deployment process.
+* http://149.165.169.93:8080/ for Build deployment process.
 
 ## Website
-* Hosted the website on http://149.165.171.36 . Please do all the required testing from the UI
+* Hosted the website on http://149.165.169.93/ . Please do all the required testing from the UI
 
 ## Hashicorp Consul
 Consul is a distributed service mesh to connect different services dynamically. In our system, we have 3 primary services running on a distributed network. Each service has at least 2 instances running so as to balance the load. Following are our services:
