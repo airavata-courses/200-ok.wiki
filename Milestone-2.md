@@ -24,6 +24,10 @@ Find it here on the [Home Page](https://github.com/airavata-courses/200-ok/wiki)
 * make a dummy commit to this branch. OR you can add your name to the testing file to mention that you are making a dummy commit and push it.
 * http://149.165.169.93:8080/ for Build deployment process.
 
+## CI/CD achieved through Jenkins:
+
+We created multiple nodes, in master-slave fashion. Each service is deployed on a different node which is connected by the consul. Every time a commit is made on the develop branch, the build job is triggered and each service is deployed on their respective node. 
+
 ## Website
 * Hosted the website on http://149.165.169.93/ . Please do all the required testing from the UI
 
@@ -36,6 +40,18 @@ Consul is a distributed service mesh to connect different services dynamically. 
 Each service instance is registered with a `consul client` which in turn connects to a central server making a complete network. Each service can connect to other services directly by using the consul service lookup rather than using the actual IP. This is useful in case a service dies, the control can be dynamically passed to another instance of the same service.
 
 You can check our service registry UI by visiting our consul services [page](http://149.165.156.109:8500/ui/dc1/services).
+
+## Test Cases
+#### Java-service:
+Gets the list of all the locations from the database on the home-page. Also, enables login and signup feature for the owners.
+
+### Python-service:
+Checks availability when you select a location in the drop-down list and click the search button. This service tells if there are parking garages available or not. 
+It also reserves a parking spot when you click the reserve button.
+
+### Node-service:
+After you log in as an owner, the node-service gets the list of all parking garages that are added by the owner. You can also go to the add-parking garage page and add a new location. The node-service adds the location in the database. When you move back to the landing page, you should be able to see the location added in the drop-down list. 
+
 
 ## Challenges Faced
 * The ssh connection did not work for all the nodes while connecting multiple nodes for pipeline
