@@ -51,6 +51,9 @@ Please email us to get the credentials.
 
 You can check the commit on develop branch in [testingJenkins](https://github.com/airavata-courses/200-ok/blob/develop/testing_jenkins) file and see that all the pipelines are deployed.
 
+## Website 
+Our website is hosted on http://149.165.169.93/
+
 ## Challenges Faced:
 
 **Kubernetes ** Setup We faced a lot and lot of issues in setting up the cluster. We were not able to access the services on master ip, but they were running properly on slave nodes.
