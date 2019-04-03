@@ -1,0 +1,60 @@
+## Revised architecture diagram and user stories
+
+Check [home page](https://github.com/airavata-courses/200-ok/wiki)
+
+## Task accomplished in this milestone
+
+* Docker Containers
+* Kubernetes Master-Slave integration
+* Jenkins CI/CD 
+* Fault tolerance using Kube Monkey
+* Load Testing using JMeter
+
+
+***
+
+### Docker Containers
+
+We used DockerHub as Docker Registry and every time when new code is pushed to the develop branch, we build new Docker images from the Dockerfile for each microservice and push it to the docker hub.
+We have docker images for:
+1. Java service - getting all locations
+2. Flask service - checking availability and reserving spot
+3. Node service - Adding parking garages and getting all the garages by one owner.
+
+### Kubernetes Cluster Master-Slave integration
+
+We set up the Kubernetes cluster in the master-slave mode to deploy the microservices. It is connected to the DockerHub and whenever a new image is pushed in the registry, kubernetes pull that image and deploy it on the cluster
+
+### Jenkins CI/CD 
+
+Each microservice has a pipeline and whenever new code is pushed to the develop branch, Jenkins test the new build and deploys it to the Kubernetes cluster.
+1. On git push to develop, Jenkins first tests the new code
+2. If the tests pass, Jenkins executes commands to make docker images for the specific microservices and create an image for the particular service.
+3. Jenkins then pushes the docker image to docker registry, in our case Docker hub
+4. After it is successfully pushed to the Docker hub, kubernetes cluster pull the new image and deploys it on the worker nodes
+
+***
+
+## Improvements from Milestone 2 :
+* CI/CD for the complete application is achieved. 
+* All the dependency issues that were faced before on starting services on different machines is solved using Docker.
+* We can be assured that the environment in the testing environment is the same as the production environment.
+* Project is more scalable than before
+
+## Jenkins server
+Our jenkins server is running on http://149.165.169.93:8080/ 
+
+Please email us to get the credentials. 
+
+You can check the commit on develop branch in [testingJenkins](https://github.com/airavata-courses/200-ok/blob/develop/testing_jenkins) file and see that all the pipelines are deployed.
+
+## Challenges Faced:
+
+**Kubernetes ** Setup We faced a lot and lot of issues in setting up the cluster. We were not able to access the services on master ip, but they were running properly on slave nodes.
+
+**Docker** containers take a lot of space and all the services had to be deployed separately as they were in a different language.
+
+
+### Fault tolerance using Kube Monkey
+
+### Load Testing using JMeter
