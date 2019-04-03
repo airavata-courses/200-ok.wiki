@@ -59,10 +59,13 @@ Our website is hosted on http://149.165.169.93/
 
 ## Challenges Faced:
 
-**Kubernetes ** Setup We faced a lot and lot of issues in setting up the cluster. We were not able to access the services on master ip, but they were running properly on slave nodes.
+**Kubernetes** Setup We faced a lot and lot of issues in setting up the cluster. We were not able to access the services on master ip, but they were running properly on slave nodes.
 
 **Docker** containers take a lot of space and all the services had to be deployed separately as they were in a different language.
 
+**Kube monkey** not enough documentation is available online to access this tool
+
+**JMeter** the application seems to have some bugs when multiple requests uses the same header. Also, Jmeter needs a very good system so as to complete all the requests.
 
 ### Fault tolerance using Kube Monkey
 
