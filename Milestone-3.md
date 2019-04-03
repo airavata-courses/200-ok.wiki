@@ -1,3 +1,6 @@
+> Note for Reviewers:
+Focus of this project is to build a scalable and highly fault tolerant web application. You might find some UI issues, which are planned to be fixed for next milestone. We would really appreciate if you could help us find issues/bugs with our backend architecture or functionalities included in the current milestone.
+
 ## Revised architecture diagram and user stories
 
 Check [home page](https://github.com/airavata-courses/200-ok/wiki)
