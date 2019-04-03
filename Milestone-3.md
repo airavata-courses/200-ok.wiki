@@ -10,7 +10,7 @@ Check [home page](https://github.com/airavata-courses/200-ok/wiki)
 * Docker Containers
 * Kubernetes Master-Slave integration
 * Jenkins CI/CD 
-* Fault tolerance using Kube Monkey
+* Fault tolerance 
 * Load Testing using JMeter
 
 
@@ -64,6 +64,8 @@ Our website is hosted on http://149.165.169.93/
 **Docker** containers take a lot of space and all the services had to be deployed separately as they were in a different language.
 
 
-### Fault tolerance using Kube Monkey
+### Fault tolerance 
+
+We deleted Kubernetes pods on our Kubernetes cluster and could see that Kubernetes was deploying pods at runtime. There was no downtime and although when we increased load using Jmeter, the response time momentarily increased
 
 ### Load Testing using JMeter
