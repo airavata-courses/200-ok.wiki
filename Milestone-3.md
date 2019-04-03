@@ -47,7 +47,11 @@ Each microservice has a pipeline and whenever new code is pushed to the develop 
 ## Jenkins server
 Our jenkins server is running on http://149.165.169.93:8080/ 
 
-Please email us to get the credentials. 
+Peer reviewers, please use below mentioned credentials:
+
+username: peer-review
+
+password: peerreview
 
 You can check the commit on develop branch in [testingJenkins](https://github.com/airavata-courses/200-ok/blob/develop/testing_jenkins) file and see that all the pipelines are deployed.
 
