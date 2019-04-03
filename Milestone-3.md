@@ -10,7 +10,7 @@ Check [home page](https://github.com/airavata-courses/200-ok/wiki)
 * Docker Containers
 * Kubernetes Master-Slave integration
 * Jenkins CI/CD 
-* Fault tolerance 
+* Fault tolerance using Kube Monkey
 * Load Testing using JMeter
 
 
@@ -66,9 +66,12 @@ Our website is hosted on http://149.165.169.93/
 
 ### Fault tolerance using Kube Monkey
 
-We deleted Kubernetes pods on our Kubernetes cluster and could see that Kubernetes was deploying pods at runtime. There was no downtime and although when we increased load using Jmeter, the response time momentarily increased
+Kubernetes deletes pods randomly for deployment. In the logs we can see that Kube monkey randomly scheduling and killing pods. We have whitelisted services and in specific intervals kubemonkey deletes pods. We can see that after deletion it makes another pod so as to maintain the count of replica. 
+
+![kube monkey logs](https://github.com/airavata-courses/200-ok/blob/master/kube%20monkey%20logs.png)
 
 ### Load Testing using JMeter
+
 Performed load balancing testing for all services simultaneously. Created test plan to measure throughput and error rate against 5000,10000,15000 requests with 10 seconds as ramp-up time.
 
 ### Summary Results:
