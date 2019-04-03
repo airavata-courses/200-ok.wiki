@@ -69,7 +69,9 @@ Our website is hosted on http://149.165.169.93/
 We deleted Kubernetes pods on our Kubernetes cluster and could see that Kubernetes was deploying pods at runtime. There was no downtime and although when we increased load using Jmeter, the response time momentarily increased
 
 ### Load Testing using JMeter
-### Summary Results for 5 instances:
+Performed load balancing testing for all services simultaneously. Created test plan to measure throughput and error rate against 5000,10000,15000 requests with 10 seconds as ramp-up time.
+
+### Summary Results:
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
