@@ -61,7 +61,7 @@ Our website is hosted on http://149.165.169.93/
 
 Kubernetes deletes pods randomly for deployment. In the logs we can see that Kube monkey randomly scheduling and killing pods. We have whitelisted services and in specific intervals kubemonkey deletes pods. We can see that after deletion it makes another pod so as to maintain the count of replica. 
 
->Reviewers can use command to watch:  ```kubectl logs kube-monkey-65b58769d4-9gzzq -n kube-system```   
+>Reviewers can use command to ```watch kubectl logs kube-monkey-65b58769d4-9gzzq -n kube-system```   
 to look at the logs of kube-monkey and how it deletes and creates pods
 
 ![kube monkey logs](https://github.com/airavata-courses/200-ok/blob/master/kube%20monkey%20logs.png)
