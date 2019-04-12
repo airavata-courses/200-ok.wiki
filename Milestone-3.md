@@ -71,7 +71,31 @@ to look at the logs of kube-monkey and how it deletes and creates pods
 Performed load balancing testing for all services simultaneously. Created test plan to measure throughput and error rate against 5000,10000,15000 requests on 3 and 5 instances with 10 seconds as ramp-up time.
 
 
-#### Performance results for 5000 requests on 5:
+#### Performance results for 5000 requests on 3 instances:
+![Summary Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-5000-1.PNG)
+![Graph Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-5000-2.PNG)
+![Response Codes per sec](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-5000-3.PNG)
+
+#### Performance results for 10000 requests on 3 instances:
+![Summary Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-10000-1.PNG)
+![Graph Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-10000-2.PNG)
+![Response Codes per sec](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-10000-3.PNG)
+
+#### Performance results for 15000 requests on 3 instances:
+![Summary Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-15000-1.PNG)
+![Graph Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-15000-2.PNG)
+![Response Codes per sec](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/3-15000-1.PNG)
+
+### Summary Results for 3 instances:
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|    5000 	|  0.03 	|   196.6 	|
+|    10000 	|   0.15 	|  104.0|
+|    15000	|  3.94 	|   118.3	|
+
+
+#### Performance results for 5000 requests on 5 instances:
 ![Summary Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/1.PNG)
 ![Graph Report](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/5000-1.PNG)
 ![Response Codes per sec](https://github.com/airavata-courses/200-ok/blob/develop/JMeter/5000-2.PNG)
