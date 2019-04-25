@@ -10,7 +10,7 @@ Completely automated web application to find the perfect parking spot.
 ![Architecture Diagram](https://github.com/airavata-courses/200-ok/blob/master/architecture_diagram.jpeg)
 
 ## Updated Architecture Diagram:
-![Distributed Architecture Diagram](https://github.com/airavata-courses/200-ok/blob/master/k8s-docker-architecture-diagram.jpg)
+![Distributed Architecture Diagram](https://github.com/airavata-courses/200-ok/blob/master/Architecture_Diagram_Milestone_4.png)
 
 ## User Stories:
 * As an `end-user`, I can `view parking locations` so that `I can find the location that is closest to me where I may find available parking`
