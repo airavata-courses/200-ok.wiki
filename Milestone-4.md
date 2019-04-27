@@ -50,5 +50,5 @@ You can test this system either using the Dashboard or by applying a service fil
   *  Make some changes in [index page](https://github.com/airavata-courses/200-ok/blob/develop/html_frontend/index.html)
   *  You will be able to check the changes after the couple of seconds.
   *  Now, go to IU jetstream and pause the 200_ok_k8_new_security-1 server. You can check the stats on haproxy server if the deployment is down and tacc is up 
-  *  Now revisit the [UI URL](http://149.165.169.93) You can see that the old version is restored.
+  *  Now revisit the [UI URL](http://js-170-90.jetstream-cloud.org) You can see that the old version is restored.
  
